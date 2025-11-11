@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projectile Motion Lab - Interactive Physics Simulation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Projectile Motion Lab</h1>
+            <p>Interactive Physics Simulation - Explore the Science of Trajectories</p>
+        </div>
+
+        <div class="main-content">
+            <div class="simulation-area">
+                <canvas id="canvas" width="800" height="600"></canvas>
+            </div>
+
+            <div class="controls-panel">
+                <div class="button-group">
+                    <button id="launchBtn">🚀 Launch</button>
+                    <button id="resetBtn">🔄 Reset</button>
+                </div>
+
+                <div class="control-group">
+                    <label>
+                        Launch Angle
+                        <span class="value-display" id="angleValue">45°</span>
+                    </label>
+                    <input type="range" id="angleSlider" min="0" max="90" value="45" step="1">
+                </div>
+
+                <div class="control-group">
+                    <label>
+                        Initial Velocity
+                        <span class="value-display" id="velocityValue">25 m/s</span>
+                    </label>
+                    <input type="range" id="velocitySlider" min="5" max="50" value="25" step="1">
+                </div>
+
+                <div class="control-group">
+                    <label>
+                        Gravity
+                        <span class="value-display" id="gravityValue">9.8 m/s²</span>
+                    </label>
+                    <input type="range" id="gravitySlider" min="1" max="20" value="9.8" step="0.1">
+                </div>
+
+                <div class="measurements">
+                    <h3>📊 Flight Measurements</h3>
+                    <div class="measurement-item">
+                        <span class="measurement-label">Max Height:</span>
+                        <span class="measurement-value" id="maxHeight">0.00 m</span>
+                    </div>
+                    <div class="measurement-item">
+                        <span class="measurement-label">Range:</span>
+                        <span class="measurement-value" id="range">0.00 m</span>
+                    </div>
+                    <div class="measurement-item">
+                        <span class="measurement-label">Time of Flight:</span>
+                        <span class="measurement-value" id="timeOfFlight">0.00 s</span>
+                    </div>
+                    <div class="measurement-item">
+                        <span class="measurement-label">Current Time:</span>
+                        <span class="measurement-value" id="currentTime">0.00 s</span>
+                    </div>
+                </div>
+
+                <div class="options">
+                    <h3>⚙️ Display Options</h3>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="showVectors" checked>
+                        <label for="showVectors">Show Velocity Vectors</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="showPrediction" checked>
+                        <label for="showPrediction">Show Prediction Path</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="showTarget" checked>
+                        <label for="showTarget">Show Target</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="showGrid">
+                        <label for="showGrid">Show Grid</label>
+                    </div>
+                </div>
+
+                <div class="legend">
+                    <h4>🎨 Color Legend</h4>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #FF6B6B;"></div>
+                        <span>Projectile</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #4ECDC4;"></div>
+                        <span>Trajectory Path</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #FFE66D;"></div>
+                        <span>Prediction Path</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #FF6B6B;"></div>
+                        <span>Velocity Vector</span>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <strong>💡 Tips:</strong><br>
+                    • 45° angle gives maximum range<br>
+                    • Higher velocity = longer flight<br>
+                    • Try to hit the target! 🎯
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="simulation.js"></script>
+</body>
+</html>
