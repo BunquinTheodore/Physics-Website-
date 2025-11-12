@@ -1,4 +1,4 @@
-# 🎯 Projectile Motion Lab - Interactive Physics Simulation
+# 🎯 Projectile Motion Lab - Interactive Physics Simulation (Manifesting Ma-approve)
 
 An engaging, educational web application that simulates projectile motion physics. Perfect for students learning about kinematics, trajectories, and the fundamental principles of motion.
 
